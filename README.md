@@ -4,6 +4,8 @@
     Bu proje göze hitap eden estetik bir dizi film web sitesi tasarımıdır. Zarif dizaynıyla dikkatleri çekmektedir.
 </p>
 
+https://github.com/user-attachments/assets/6ff56525-c947-49cc-867a-dca9304088f0
+
 <hr>
 
 <h2>Projenin Özellikleri </h2>
